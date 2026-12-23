@@ -1,0 +1,36 @@
+{
+  "scope": "Real Windows process launch; invalid-location plugin callback; no serial-open call, hardware or audio playback",
+  "vlc_sha256": "63d0d02df6e466d642b824dc66be6b5a134bf98b26747ffac8ec0d879dc180d7",
+  "plugin_sha256": "4cc2eddd3a4274e04427dfde685e865aa28f6b574c4d922cb553469bbbd67edf",
+  "launcher_sha256": "7d0daca8e6787a8e512c58f5f5cf8a3e80589bfe9b72fe3318d4215a568c6561",
+  "fixture_sha256": "272becefa4bae84f83dc361ef95a12b30f0f99db2705376574c927093e5eba2c",
+  "checks": [
+    {
+      "mode": "default",
+      "exit_code": 0,
+      "plugin_executed": true,
+      "environment_restored": true,
+      "log_sha256": "e6d49a0756727bba66c277da3b8254db6681b697b14bc96ce7fd3a7562ea465b"
+    },
+    {
+      "mode": "explicit",
+      "exit_code": 0,
+      "plugin_executed": true,
+      "environment_restored": true,
+      "log_sha256": "b7e6a74062d630d78b9ebefd8f5dd067f45622313a6b643caddadc58b94ce0c5"
+    },
+    {
+      "mode": "invalid-control",
+      "exit_code": 0,
+      "plugin_executed": false,
+      "environment_restored": true,
+      "log_sha256": "d06b0c5ccfd3d2ab4e78bf9b9bf2c31ac822d4b1dcd77cf6b59ae306e109db70"
+    }
+  ],
+  "vlc_version": "3.0.24 Windows x64",
+  "runtime_core": "Clean portable runtime with no CYD plugin in its built-in plugin directory",
+  "fixture": "Local XSPF -> cydpcm://host-fixture-invalid; PortName fails before CreateFileA",
+  "plugin_source_sha256": "286e174df5915872fb00f15f545a30765f428591ebfa26c0b6797bd1edf5ca16",
+  "historical_mock": "Earlier 9bffd6c harness mocked Start-Process; replaced for runtime qualification by test-runtime.ps1",
+  "hardware": "NOT-RUN"
+}

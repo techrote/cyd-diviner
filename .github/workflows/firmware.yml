@@ -46,3 +46,10 @@ jobs:
       - name: Build and validate the VLC plugin DLL
         shell: pwsh
         run: ./tools/vlc/build.ps1
+      - name: Exercise real VLC launcher without a serial port
+        shell: pwsh
+        run: ./tools/vlc/test-runtime.ps1 -VlcPath .pio/vlc-sdk/vlc-3.0.24/vlc.exe -OutputDirectory .pio/vlc-runtime-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vlc-runtime-receipt
+          path: .pio/vlc-runtime-test/receipt.json
