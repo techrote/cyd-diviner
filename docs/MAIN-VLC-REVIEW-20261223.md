@@ -1,6 +1,6 @@
 # Main VLC launcher portability review
 
-23 December 2026 â€” **Draft/HOLD host-only change**.
+23 December 2026 — **Draft/HOLD host-only change**.
 Base is the already published portrait source
 [`12a2a77a737278d9681f02477bd1bf803178c517`](https://github.com/techrote/cyd-diviner/commit/12a2a77a737278d9681f02477bd1bf803178c517),
 on `codex/cyd-native-portrait`. [#6](https://github.com/techrote/cyd-diviner/pull/6)
