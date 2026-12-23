@@ -1,0 +1,25 @@
+[
+  {
+    "mode": "default",
+    "raw_log_sha256": "e6d49a0756727bba66c277da3b8254db6681b697b14bc96ce7fd3a7562ea465b",
+    "selected_lines": [
+      "main debug: plug-ins loaded: 494 modules",
+      "cydpcm error: Expected a Windows COM port, for example cydpcm://COM21"
+    ]
+  },
+  {
+    "mode": "explicit",
+    "raw_log_sha256": "b7e6a74062d630d78b9ebefd8f5dd067f45622313a6b643caddadc58b94ce0c5",
+    "selected_lines": [
+      "main debug: plug-ins loaded: 494 modules",
+      "cydpcm error: Expected a Windows COM port, for example cydpcm://COM21"
+    ]
+  },
+  {
+    "mode": "invalid-control",
+    "raw_log_sha256": "d06b0c5ccfd3d2ab4e78bf9b9bf2c31ac822d4b1dcd77cf6b59ae306e109db70",
+    "selected_lines": [
+      "main debug: plug-ins loaded: 493 modules"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "base": "12a2a77a737278d9681f02477bd1bf803178c517",
+  "repair_commit": "5506bae6b4495407746090b06658e6535dc83bf1",
+  "dependency": "M5GFX 0.2.31",
+  "upstream_commit": "cd363dde6362ab3f9419661cf3ab7a6b4f06f620",
+  "base_result": "FAIL before compilation: registry m5stack/M5GFX 0.2.31 unavailable",
+  "repaired_build": "PASS on Main: platformio run -e cardputer",
+  "program_bytes": 1642987,
+  "static_ram_bytes": 63180,
+  "firmware_bytes": 1643392,
+  "firmware_sha256": "b33af6403bde7a74c6487021fe93584822576a93614cb8cf3201689492bf9c71",
+  "hardware": "NOT-RUN",
+  "logs_retention": "Original base/build logs retained locally in reconcile-main-20261223; no raw private paths published",
+  "hosted_status": "Inspect separate repair branch run; #10 retains original dependency pin"
+}
