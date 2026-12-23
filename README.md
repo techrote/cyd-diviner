@@ -1,5 +1,7 @@
 # Diviner
 
+[Main launcher review and published portrait status](docs/MAIN-VLC-REVIEW-20261223.md): host-only cleanup on a separate draft; #6 is merged and #7/#8 remain drafts.
+
 Diviner is a pocket synthesiser, visual instrument, and radio companion in a
 Daedric and Lain-inspired style. Its apps, called **rites**, share a carousel,
 a hand-rasterised Daedric font, and a synth engine. This fork adds standalone

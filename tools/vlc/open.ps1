@@ -8,10 +8,13 @@ param(
 
     [string]$VlcPath = (Join-Path $env:ProgramFiles 'VideoLAN\VLC\vlc.exe'),
 
-    [string]$PluginDirectory = (Join-Path $PSScriptRoot '..\..\.pio\vlc-plugin')
+    [string]$PluginDirectory
 )
 
 $ErrorActionPreference = 'Stop'
+if (-not $PSBoundParameters.ContainsKey('PluginDirectory')) {
+    $PluginDirectory = Join-Path $PSScriptRoot '..\..\.pio\vlc-plugin'
+}
 if (-not (Test-Path -LiteralPath $VlcPath -PathType Leaf)) {
     throw 'VLC was not found. Pass the path to VLC 3.0.24 (Windows x64) with -VlcPath.'
 }
